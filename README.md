@@ -1,12 +1,12 @@
-<div align="center">
+ <div align="center">
 
 # 🛡️ Red Team Lab Writeups
 
-**Hands-on penetration testing, vulnerability analysis, and CTF writeups from authorized training environments.**
+**Hands-on penetration testing, ethical hacking, vulnerability analysis, and CTF writeups.**
 
 ![Focus](https://img.shields.io/badge/Focus-Offensive%20Security-red?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Writeups](https://img.shields.io/badge/Writeups-14-success?style=for-the-badge)
+![Writeups](https://img.shields.io/badge/Writeups-52-success?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Actively%20Updated-blue?style=for-the-badge)
 
 </div>
@@ -15,23 +15,28 @@
 
 ## 📖 Overview
 
-This repository documents my practical learning journey across **web application security, reconnaissance, exploitation, vulnerability analysis, steganography, and offensive security techniques**.
+This repository contains my hands-on cybersecurity lab work and technical writeups, primarily focused on **penetration testing, web application security, Linux and Windows privilege escalation, reverse engineering, digital forensics, and offensive security**.
 
-Each writeup walks through the methodology end to end: enumeration, identifying the weakness, exploitation, and key takeaways.
+The writeups document my approach to security challenges, including reconnaissance, enumeration, vulnerability identification, exploitation, analysis, and key findings.
 
-> [!WARNING]
-> **Disclaimer:** All testing documented here was performed against intentionally vulnerable systems in authorized training and CTF environments. The techniques and commands are provided for **educational purposes only**.
+Most exercises are performed in intentionally vulnerable systems, CTF platforms, and authorized training environments.
+
+> **Disclaimer:** These writeups are published for educational purposes. All testing is conducted in authorized labs and controlled environments.
 
 ---
 
-## 📑 Table of Contents
+## 📊 Repository Statistics
 
-- [Repository Structure](#-repository-structure)
-- [Lab Categories](#-lab-categories)
-- [Tools & Technologies](#️-tools--technologies)
-- [Writeups](#-writeups)
-- [Purpose](#-purpose)
-- [Legal & Ethical Use](#️-legal--ethical-use)
+| Metric | Count |
+|---|---:|
+| Total documented challenges | 52 |
+| Categories | 14 |
+| Web security writeups | 16 |
+| Reverse engineering writeups | 10 |
+| Forensics writeups | 5 |
+| Linux escalation writeups | 5 |
+
+*Counts include individual challenge documentation stored in nested README files.*
 
 ---
 
@@ -40,127 +45,185 @@ Each writeup walks through the methodology end to end: enumeration, identifying 
 ```text
 RedTeam-Lab-Writeups/
 │
-├── Web/
-│   ├── Broken Access Control.md
-│   ├── Broken Authentication_web.md
-│   ├── Command Injection.md
-│   ├── Ignore The Door.md
-│   ├── Insecure Deserialization.md
-│   ├── Monkey.md
-│   ├── Sensitivity/
-│   ├── Serial-Killer/
-│   ├── SocketStorm.md
-│   ├── Source/
-│   ├── SSTI_web.md
-│   └── XXE.md
-│
-├── Steganography/
-│   └── Hidden/
-│
+├── Buffer_Overflow/
+├── Docker_Security/
+├── Ethical_Hacking_Jr/
+├── Forensic/
+├── Linux_Escalation/
 ├── Misc/
-│   └── UnRavel/
-│
-└── README.md
+├── Password_Cracking/
+├── Post_Exploitation/
+├── Privilege_Escalation/
+├── Pwn/
+├── Reversing/
+├── Steganography/
+├── Web/
+└── Windows_Escalation/
 ```
 
 ---
 
-## 🧪 Lab Categories
+## 📚 Writeups by Category
 
-### 🌐 Web Application Security
+### 🌐 Web Application Security — 16
 
-Writeups covering common web vulnerabilities and offensive techniques:
+| Challenge | Writeup |
+|---|---|
+| Alohomora | [Read](Web/Alohomora_web.md) |
+| Blind SQLi | [Read](Web/Blind%20SQLi.md) |
+| Broken Access Control | [Read](Web/Broken%20Access%20Control.md) |
+| Broken Authentication | [Read](Web/Broken%20Authentication_web.md) |
+| Command Injection | [Read](Web/Command%20Injection.md) |
+| Ignore The Door | [Read](Web/Ignore%20The%20Door.md) |
+| Insecure Deserialization | [Read](Web/Insecure%20Deserialization.md) |
+| Monkey | [Read](Web/Monkey.md) |
+| Sensitivity | [Read](Web/Sensitivity/) |
+| Serial Killer | [Read](Web/Serial-Killer/) |
+| SocketStorm | [Read](Web/SocketStorm.md) |
+| Source | [Read](Web/Source/) |
+| SQLi Lab | [Read](Web/SQLi-Lab/) |
+| SSTI | [Read](Web/SSTI_web.md) |
+| XSS | [Read](Web/XSS/XSS.md) |
+| XXE | [Read](Web/XXE.md) |
 
-- Broken Access Control
-- Broken Authentication
-- Command Injection
-- Insecure Deserialization
-- Server-Side Template Injection (SSTI)
-- XML External Entity (XXE)
-- Source Code Analysis
-- Authentication & Authorization Testing
-- Web Enumeration & Reconnaissance
-- Exploitation of intentionally vulnerable applications
+### 🐧 Linux Privilege Escalation — 5
 
-### 🔐 Steganography
+| Challenge | Writeup |
+|---|---|
+| Cronman | [Read](Linux_Escalation/cronman.md) |
+| LXD Escape | [Read](Linux_Escalation/LXD%20Escape.md) |
+| NFS Misconfiguration | [Read](Linux_Escalation/NFS%20Misconfiguration.md) |
+| SUID Secrets | [Read](Linux_Escalation/SUID%20Secrets.md) |
+| Superid | [Read](Linux_Escalation/Superid.md) |
 
-Challenges involving hidden information, file analysis, metadata inspection, and steganographic techniques.
+### 🪟 Windows Privilege Escalation — 2
 
-### 🧩 Miscellaneous
+| Challenge | Writeup |
+|---|---|
+| DPAPI | [Read](Windows_Escalation/DPAPI.md) |
+| Potato Protocol | [Read](Windows_Escalation/Potato%20Protocol.md) |
 
-Challenges involving encoding, obfuscation, file analysis, and other techniques that don't fit the primary categories.
+### 🔬 Reverse Engineering — 10
+
+| Challenge | Writeup |
+|---|---|
+| Binary Exploration | [Read](Reversing/Binary%20Exploration.md) |
+| ezpz | [Read](Reversing/ezpz.md) |
+| keygen_me | [Read](Reversing/keygen_me.md) |
+| RevCLG | [Read](Reversing/RevCLG.md) |
+| Strings | [Read](Reversing/Strings.md) |
+| traceme | [Read](Reversing/traceme.md) |
+| Veiled | [Read](Reversing/Veiled.md) |
+| WOPR | [Read](Reversing/WOPR.md) |
+| XOR Secrets | [Read](Reversing/XOR%20Secrets.md) |
+| UPX Unraveled | [Read](Reversing/upx_unraveled/) |
+
+### 🧱 Buffer Overflow — 2
+
+| Challenge | Writeup |
+|---|---|
+| Easy Overflow | [Read](Buffer_Overflow/Easy_Overflow.md) |
+| Medium Overflow | [Read](Buffer_Overflow/Medium%20Overflow.md) |
+
+### ⚙️ Pwn — 1
+
+| Challenge | Writeup |
+|---|---|
+| ret2win | [Read](Pwn/ret2win.md) |
+
+### 🐳 Docker Security — 3
+
+| Challenge | Writeup |
+|---|---|
+| Docker 1 | [Read](Docker_Security/Docker1.md) |
+| Docker 2 | [Read](Docker_Security/Docker%202.md) |
+| Docker 3 | [Read](Docker_Security/Docker%203.md) |
+
+### 🔎 Digital Forensics — 5
+
+| Challenge | Writeup |
+|---|---|
+| Data Unraveled | [Read](Forensic/Data_unraveled.md) |
+| Dump TCP | [Read](Forensic/Dump_tcp.md) |
+| Foremost Quest | [Read](Forensic/Foremost%20Quest.md) |
+| Policy of Least Resistance | [Read](Forensic/Policy%20of%20Least%20Resistance.md) |
+| Web Traffic | [Read](Forensic/web_traffic.md) |
+
+### 🔐 Cryptography & Password Cracking — 1
+
+| Challenge | Writeup |
+|---|---|
+| SSH Password Cracking | [Read](Password_Cracking/SSH%20Password%20Cracking.md) |
+
+### 🕵️ Steganography — 1
+
+| Challenge | Writeup |
+|---|---|
+| Steghide CTF | [Read](Steganography/Steghide%20CTF%20Writeup.md) |
+
+### 🧩 Miscellaneous — 2
+
+| Challenge | Writeup |
+|---|---|
+| Calculator | [Read](Misc/Calculator.md) |
+| Skill Issue | [Read](Misc/Skill%20issue_readme.md) |
+
+### 🛠️ Ethical Hacking Jr — 1
+
+| Challenge | Writeup |
+|---|---|
+| Secrets Unveiled | [Read](Ethical_Hacking_Jr/Secrets%20Unveiled.md) |
+
+### 🔓 Post Exploitation — 1
+
+| Challenge | Writeup |
+|---|---|
+| Port Forwarding | [Read](Post_Exploitation/Port%20Forwarding.md) |
+
+### 🛡️ Privilege Escalation — 2
+
+| Challenge | Writeup |
+|---|---|
+| Privilege Escalation Lab 1 | [Read](Privilege_Escalation/Privilege%20Escalation%20Lab%201.md) |
+| Privilege Escalation Lab 2 | [Read](Privilege_Escalation/Privilege%20Escalation%20Lab%202.md) |
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-| Category | Tools |
+Tools and technologies used across different labs and writeups:
+
+| Area | Tools |
 |---|---|
-| **Operating System** | Kali Linux |
-| **Web Testing** | Burp Suite, curl, SQLmap, Gobuster |
-| **Recon & Scanning** | Nmap, Gobuster |
-| **Credential Attacks** | Hydra |
-| **Forensics & Stego** | Steghide, Binwalk, ExifTool |
-| **Scripting** | Python, Linux command-line utilities |
-
----
-
-## 📚 Writeups
-
-### 🌐 Web Application Security
-
-| # | Challenge | Focus | Writeup |
-|:-:|---|---|:-:|
-| 1 | Broken Access Control | Access Control | [📝 Read](Web/Broken%20Access%20Control.md) |
-| 2 | Broken Authentication | Authentication | [📝 Read](Web/Broken%20Authentication_web.md) |
-| 3 | Command Injection | Command Injection | [📝 Read](Web/Command%20Injection.md) |
-| 4 | Ignore The Door | Web Security | [📝 Read](Web/Ignore%20The%20Door.md) |
-| 5 | Insecure Deserialization | Deserialization | [📝 Read](Web/Insecure%20Deserialization.md) |
-| 6 | Monkey | Web Security | [📝 Read](Web/Monkey.md) |
-| 7 | Sensitivity | Web Security | [📝 Read](Web/Sensitivity/) |
-| 8 | Serial Killer | Web Security | [📝 Read](Web/Serial-Killer/) |
-| 9 | SocketStorm | Web Security | [📝 Read](Web/SocketStorm.md) |
-| 10 | Source | Source Code Analysis | [📝 Read](Web/Source/) |
-| 11 | SSTI | Server-Side Template Injection | [📝 Read](Web/SSTI_web.md) |
-| 12 | XXE | XML External Entity | [📝 Read](Web/XXE.md) |
-
-### 🔐 Steganography
-
-| # | Challenge | Focus | Writeup |
-|:-:|---|---|:-:|
-| 1 | Hidden | Steganography / File Analysis | [📝 Read](Steganography/Hidden/) |
-
-### 🧩 Miscellaneous
-
-| # | Challenge | Focus | Writeup |
-|:-:|---|---|:-:|
-| 1 | UnRavel | Encoding / Analysis | [📝 Read](Misc/UnRavel/) |
+| Operating Systems | Kali Linux, Linux, Windows |
+| Web Application Testing | Burp Suite, curl, SQLmap, Gobuster |
+| Reconnaissance & Scanning | Nmap, Netcat |
+| Password & Credential Analysis | John the Ripper, ssh2john |
+| Digital Forensics | Wireshark, foremost, ExifTool |
+| Reverse Engineering | Ghidra, radare2, Binary Ninja, objdump, strings |
+| Binary Analysis | UPX, ltrace, xxd |
+| Scripting | Python, Bash, Linux command-line utilities |
+| Container Security | Docker |
 
 ---
 
 ## 🎯 Purpose
 
-- Document hands-on cybersecurity labs
-- Practice penetration testing methodologies
-- Understand real-world vulnerability classes in controlled environments
-- Improve technical documentation and reporting skills
-- Track my progress in offensive security
-- Build a practical cybersecurity portfolio
-
----
-
-## 📈 Progress
-
-This repository is continuously updated as I complete new labs, challenges, and security exercises. Watch or star the repo to follow along.
+- Document hands-on cybersecurity labs and CTF challenges.
+- Develop practical penetration testing skills.
+- Understand common vulnerabilities and exploitation techniques.
+- Improve Linux and Windows security knowledge.
+- Practice reverse engineering and forensic analysis.
+- Build technical documentation and security reporting skills.
+- Maintain a public portfolio of practical offensive security work.
 
 ---
 
 ## ⚖️ Legal & Ethical Use
 
-All techniques demonstrated in this repository are intended for **authorized security testing, cybersecurity education, CTFs, and controlled laboratory environments**.
+All content in this repository is intended for cybersecurity education, authorized penetration testing, CTF competitions, and controlled laboratory environments.
 
-> [!CAUTION]
-> Do **not** use these techniques against systems without explicit written authorization.
+> **Important:** Do not use these techniques against systems without explicit permission from the system owner.
 
 ---
 
